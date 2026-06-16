@@ -14,9 +14,9 @@ function Contact() {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/contact",
-        form
-      );
+  "https://portfolio-fbk7.onrender.com/api/contact",
+  formData
+)
 
       alert("Message Sent Successfully!");
 
