@@ -14,9 +14,9 @@ function Contact() {
 
     try {
       await axios.post(
-  "https://portfolio-fbk7.onrender.com/api/contact",
-  formData
-)
+        "https://portfolio-fbk7.onrender.com/api/contact",
+        form
+      );
 
       alert("Message Sent Successfully!");
 
@@ -27,6 +27,7 @@ function Contact() {
         message: "",
       });
     } catch (error) {
+      console.error("Contact Form Error:", error);
       alert("Failed to send message");
     }
   };
@@ -52,6 +53,7 @@ function Contact() {
           onChange={(e) =>
             setForm({ ...form, name: e.target.value })
           }
+          required
         />
 
         <input
@@ -62,6 +64,7 @@ function Contact() {
           onChange={(e) =>
             setForm({ ...form, email: e.target.value })
           }
+          required
         />
 
         <input
@@ -72,6 +75,7 @@ function Contact() {
           onChange={(e) =>
             setForm({ ...form, subject: e.target.value })
           }
+          required
         />
 
         <textarea
@@ -82,10 +86,12 @@ function Contact() {
           onChange={(e) =>
             setForm({ ...form, message: e.target.value })
           }
+          required
         />
 
         <button
-          className="bg-cyan-500 px-8 py-3 rounded-xl"
+          type="submit"
+          className="bg-cyan-500 hover:bg-cyan-600 transition px-8 py-3 rounded-xl font-semibold"
         >
           Send Message
         </button>
