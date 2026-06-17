@@ -15,8 +15,8 @@ function Projects() {
       title: "The Engineers Kitchen",
       description:
         "A modern e-commerce web application featuring product catalog management, shopping cart functionality, secure authentication, role-based access control, and order management.",
-      github: "#",
-      demo: "#",
+      github: "https://github.com/yashutkhede07-blip/THE-ENGINEERS-KITCHEN",
+      demo: "https://the-engineers-kitchen.vercel.app",
       technologies:
         "React, Node.js, Express.js, PostgreSQL, Prisma, JWT",
     },
